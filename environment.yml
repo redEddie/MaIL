@@ -1,0 +1,6 @@
+name: mail.10
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+prefix: /home/jeonchanwook/miniconda3/envs/mail.10

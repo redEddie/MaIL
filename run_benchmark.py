@@ -1,6 +1,12 @@
 import os
+import sys
 import logging
 import random
+
+# Add project root to path to ensure imports work regardless of working directory
+project_root = os.path.dirname(os.path.abspath(__file__))
+if project_root not in sys.path:
+    sys.path.insert(0, project_root)
 
 import hydra
 import numpy as np
