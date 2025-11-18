@@ -1,4 +1,13 @@
 # MaIL
+Libero 레포에서 torch버전 업그레이드 후 호환성을 위해
+
+**기존 코드에서**
+```init_states = torch.load(init_states_path)```
+
+**다음과 같이 변경**
+```init_states = torch.load(init_states_path, weights_only=False)```
+
+---
 
 [Paper](https://openreview.net/forum?id=IssXUYvVTg), [Arxiv](https://arxiv.org/abs/2406.08234), [Project Page](https://xiaogangjia.github.io/mail_website/), [CoRL 2024](https://www.corl.org/home)
 
